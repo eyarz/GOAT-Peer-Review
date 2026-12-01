@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Gary: Smarter Than a Goat</title>
+<meta name="description" content="Gary believes what everyone believes. Real research makes him smarter. Watch along and make sure you're smarter than a goat.">
+<meta property="og:title" content="Dr. Gary: Smarter Than a Goat">
+<meta property="og:description" content="Real research papers, reviewed by a goat in about a minute.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23E8466A' stroke='%231F2A44' stroke-width='6'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial' font-weight='900' font-size='30' fill='%23FFF4E2'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFF4E2}
+a{color:#E8466A}a:hover{color:#1F2A44}
+.fur{fill:#E9E0D2}.ink{stroke:#1F2A44;stroke-width:5;stroke-linejoin:round}
+.live .g-body{animation:bob 1.6s ease-in-out infinite}.live .g-tail{transform-box:fill-box;transform-origin:70% 100%;animation:wag .45s ease-in-out infinite alternate}
+.live .g-head{transform-box:fill-box;transform-origin:8% 92%;animation:hhead 10s .4s infinite both}.live .g-eye{transform-box:fill-box;transform-origin:50% 50%;animation:blink 4s infinite}
+.live .float{animation:float 5s ease-in-out infinite}.live .pop{animation:pop .7s .3s cubic-bezier(.3,1.6,.5,1) both}.live .stamp{animation:stamp .5s 1.3s cubic-bezier(.3,1.8,.5,1) both}
+.live .fill{animation:fill 3.2s 1.8s cubic-bezier(.6,0,.2,1) both}.live .ticker{animation:tick 30s linear infinite}.live .cloud{animation:drift 26s ease-in-out infinite alternate}
+.live .chomp{animation:chomp 1.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}@keyframes wag{from{transform:rotate(-14deg)}to{transform:rotate(16deg)}}@keyframes nod{0%,60%,100%{transform:rotate(0)}75%{transform:rotate(7deg)}}@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes float{50%{transform:translateY(-14px) rotate(-4deg)}}@keyframes pop{from{transform:scale(.2);opacity:0}}@keyframes stamp{from{transform:scale(2.6) rotate(-10deg);opacity:0}}
+@keyframes fill{from{width:0}}@keyframes tick{to{transform:translateX(-50%)}}@keyframes drift{to{transform:translateX(70px)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes chomp{50%{transform:scale(1.18) rotate(-8deg)}}
+.card{transition:transform .25s,box-shadow .25s}.card:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:14px 18px 0 #1F2A44}
+.btn{transition:transform .15s,box-shadow .15s}.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 10px 0 #1F2A44}
+.live .h-think{transform-origin:20% 100%;animation:hth 10s .4s infinite both}.live .h-paper{animation:hpp 10s .4s infinite both}.live .h-bite{animation:hbite 10s .4s infinite both}.live .h-gape{transform-box:fill-box;transform-origin:50% 0;animation:hgape 10s .4s infinite both}
+.live .h-gl,.live .h-tw{transform-box:fill-box;transform-origin:50% 50%}.live .h-gl{animation:hgl 10s .4s infinite both}.live .h-cap{animation:hcap 10s .4s infinite both}.live .h-say{transform-origin:20% 100%;animation:hsay 10s .4s infinite both}.live .h-tw{animation:htw 10s .4s infinite both}
+.live .h-ch{animation:hch 10s infinite both}.live .h-ch1{animation-delay:.4s}.live .h-ch2{animation-delay:.9s}.live .h-ch3{animation-delay:1.4s}.live .h-cr{animation:hcr 10s infinite both}.live .h-cr1{animation-delay:.4s}.live .h-cr2{animation-delay:.9s}.live .h-cr3{animation-delay:1.4s}
+@keyframes hth{0%{opacity:0;transform:scale(.3)}4%,28%{opacity:1;transform:scale(1)}32%,100%{opacity:0;transform:scale(.9)}}@keyframes hpp{0%,20%{opacity:0;transform:translate(220px,-300px) rotate(40deg)}24%{opacity:1}36%,44%{opacity:1;transform:translate(0,0) rotate(-6deg)}47%{transform:translate(-6px,2px) rotate(-6deg)}52%{transform:translate(-12px,4px) rotate(-5deg)}57%{opacity:1;transform:translate(-18px,6px) rotate(-4deg) scale(1)}60%,100%{opacity:0;transform:translate(-40px,-6px) rotate(-4deg) scale(.15)}}
+@keyframes hbite{0%,45.5%{clip-path:polygon(0 0,10% 0,20% 0,30% 0,40% 0,100% 0,100% 100%,0 100%,0 66%,0 33%)}46.5%,50.5%{clip-path:polygon(14% 18%,22% 8%,30% 16%,36% 4%,44% 0,100% 0,100% 100%,0 100%,0 60%,6% 30%)}51.5%,55.5%{clip-path:polygon(34% 40%,42% 20%,52% 30%,58% 8%,68% 0,100% 0,100% 100%,0 100%,0 76%,14% 54%)}56.5%,100%{clip-path:polygon(60% 60%,66% 36%,76% 44%,82% 16%,92% 0,100% 0,100% 100%,0 100%,10% 88%,36% 74%)}}
+@keyframes hgape{0%,44%{opacity:0;transform:scaleY(.2)}45%{opacity:1;transform:scaleY(1)}46.5%{transform:scaleY(.2)}50%{transform:scaleY(1)}51.5%{transform:scaleY(.2)}55%{transform:scaleY(1)}56.5%{transform:scaleY(.2)}58%{transform:scaleY(.7)}59%{transform:scaleY(.2)}60%{transform:scaleY(.7)}61%{opacity:1;transform:scaleY(.2)}62%,100%{opacity:0}}
+@keyframes hhead{0%,40%,100%{transform:rotate(0)}44%{transform:rotate(-4deg)}46%{transform:rotate(6deg)}49%{transform:rotate(-3deg)}51%{transform:rotate(6deg)}54%{transform:rotate(-3deg)}56%{transform:rotate(6deg)}58%{transform:rotate(1deg)}59%{transform:rotate(3deg)}60%{transform:rotate(1deg)}61%{transform:rotate(3deg)}64%{transform:rotate(0)}}
+@keyframes hch{0%,45.5%{opacity:0;transform:scale(.3) rotate(-10deg)}47%{opacity:1;transform:scale(1.25) rotate(-6deg)}51%{opacity:1;transform:scale(1) rotate(-6deg)}53%,100%{opacity:0}}@keyframes hcr{0%,46%{opacity:0;transform:translate(0,0) rotate(0)}47%{opacity:1}57%,100%{opacity:0;transform:translate(-10px,150px) rotate(220deg)}}
+@keyframes hgl{0%,62%{opacity:0;transform:scale(.2)}66%,94%{opacity:1;transform:scale(1)}98%,100%{opacity:0}}@keyframes hcap{0%,64%{opacity:0;transform:translateY(-80px)}69%,94%{opacity:1;transform:translateY(0)}98%,100%{opacity:0}}@keyframes hsay{0%,70%{opacity:0;transform:scale(.3)}74%,94%{opacity:1;transform:scale(1)}98%,100%{opacity:0}}@keyframes htw{0%,65%,100%{opacity:0;transform:scale(0) rotate(0)}70%{opacity:1;transform:scale(1.3) rotate(45deg)}86%{opacity:0;transform:scale(.6) rotate(90deg)}}
+.live .holo{animation:holo 5s ease-in-out infinite}@keyframes holo{0%,40%{background-position:120% 0}80%,100%{background-position:-20% 0}}
+.live .c-head{transform-box:fill-box;transform-origin:50% 85%;animation:tilt 4.5s ease-in-out infinite}.live .c-eye{transform-box:fill-box;transform-origin:50% 50%;animation:blink 4s infinite}@keyframes tilt{50%{transform:rotate(-4deg)}}
+@media (prefers-reduced-motion:reduce){.live *{animation:none!important}}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div class="lp live" style="font-family:Inter,system-ui,sans-serif;color:#1F2A44;background:#FFF4E2;overflow:hidden">
+
+<header style="background:#FCDCD1">
+<nav style="max-width:1200px;margin:0 auto;padding:22px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<a href="#top" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#1F2A44">
+<span style="width:48px;height:48px;border-radius:50%;background:#E8466A;border:4px solid #1F2A44;display:flex;align-items:center;justify-content:center;color:#FFF4E2;font-weight:900;font-size:22px">G</span>
+<span style="display:flex;flex-direction:column"><span style="font-weight:900;font-size:26px;letter-spacing:-0.02em">Dr. Gary</span><span style="font-weight:700;font-size:14px;opacity:.7">@GOATPeerReview</span></span>
+</a>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:28px;font-weight:800;font-size:17px">
+<a href="#gary" style="color:#1F2A44;text-decoration:none">Meet Gary</a>
+<a href="#episodes" style="color:#1F2A44;text-decoration:none">Episodes</a>
+<a class="btn" href="https://www.youtube.com/@GOATPeerReview" style="background:#1F2A44;color:#FFF4E2;text-decoration:none;padding:13px 24px;border-radius:999px;box-shadow:5px 6px 0 #E8466A">Subscribe</a>
+</div>
+</nav>
+</header>
+
+<section id="top" style="position:relative;background:linear-gradient(#FCDCD1,#FFF4E2 78%)">
+<div style="max-width:1200px;margin:0 auto;padding:40px 32px 0;display:flex;flex-wrap:wrap;align-items:center;gap:40px">
+<div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:28px;padding-bottom:40px">
+<span style="align-self:flex-start;background:#1F2A44;color:#FFF4E2;font-weight:900;font-size:15px;letter-spacing:.1em;padding:9px 18px;border-radius:999px;border:3px solid #E8466A">BASED ON REAL RESEARCH PAPERS</span>
+<h1 style="margin:0;font-size:clamp(56px,7.4vw,108px);line-height:.93;font-weight:900;letter-spacing:-0.035em">Get smarter than a goat <span style="color:#E8466A">in 60 seconds.</span></h1>
+<p style="margin:0;font-size:24px;line-height:1.4;font-weight:600;max-width:520px">Gary believes what everyone believes. Real research makes him smarter. Watch along and make sure you're smarter than a goat.</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<a class="btn" href="#episodes" style="background:#E8466A;color:#FFF4E2;text-decoration:none;font-weight:900;font-size:20px;padding:18px 30px;border-radius:999px;border:4px solid #1F2A44;box-shadow:6px 7px 0 #1F2A44;display:flex;align-items:center;gap:10px"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3 L17 10 L5 17 Z" style="fill:#FFF4E2"/></svg>Watch the Shorts</a>
+<a class="btn" href="https://www.youtube.com/@GOATPeerReview" style="background:#FFF4E2;color:#1F2A44;text-decoration:none;font-weight:900;font-size:20px;padding:18px 30px;border-radius:999px;border:4px solid #1F2A44;box-shadow:6px 7px 0 #1F2A44">Subscribe on YouTube</a>
+</div>
+</div>
+
+<div style="flex:1 1 420px;min-width:0;display:flex;justify-content:center">
+<div style="position:relative;width:100%;max-width:560px;aspect-ratio:560/600">
+<div style="position:absolute;right:2%;top:4%;width:52%;aspect-ratio:1;border-radius:50%;background:#FBD8CF;opacity:.75"></div>
+<div style="position:absolute;right:14%;top:16%;width:28%;aspect-ratio:1;border-radius:50%;background:#FBD8CF"></div>
+<svg class="cloud" viewBox="-130 -90 270 130" aria-hidden="true" style="position:absolute;left:30%;top:0;width:34%"><path d="M-120 30 Q-120 -10 -80 -10 Q-70 -60 -10 -56 Q30 -90 80 -50 Q130 -50 130 0 Q140 30 110 30 Z" style="fill:#FFF4E2;opacity:.9"/></svg>
+<svg class="gary" viewBox="-130 -320 340 340" aria-hidden="true" style="position:absolute;left:0;bottom:5%;width:91%">
+<ellipse cx="0" cy="6" rx="120" ry="14" style="fill:rgba(31,42,68,.14)"/>
+<g class="g-body">
+<g transform="translate(-50 -124)"><path d="M0 0 L3 62 L-2 112" style="fill:none;stroke:#949396;stroke-width:13;stroke-linecap:round;stroke-linejoin:round"/><path d="M-14 110 h26 l-2 12 h-22 Z" style="fill:#1F2A44"/></g>
+<g transform="translate(76 -124)"><path d="M0 0 L3 62 L-2 112" style="fill:none;stroke:#949396;stroke-width:13;stroke-linecap:round;stroke-linejoin:round"/><path d="M-14 110 h26 l-2 12 h-22 Z" style="fill:#1F2A44"/></g>
+<g transform="translate(-70 -124)"><path d="M0 0 L3 62 L-2 112" style="fill:none;stroke:#B7B3AF;stroke-width:13;stroke-linecap:round;stroke-linejoin:round"/><path d="M-14 110 h26 l-2 12 h-22 Z" style="fill:#1F2A44"/></g>
+<g transform="translate(56 -124)"><path d="M0 0 L3 62 L-2 112" style="fill:none;stroke:#B7B3AF;stroke-width:13;stroke-linecap:round;stroke-linejoin:round"/><path d="M-14 110 h26 l-2 12 h-22 Z" style="fill:#1F2A44"/></g>
+<g transform="translate(-84 -156)"><g class="g-tail"><path class="fur ink" d="M-6 -44 Q-22 -78 -4 -94 Q10 -72 6 -46 Z"/></g></g>
+<path class="fur ink" d="M-95 -186 Q-96 -212 -68 -212 L58 -208 Q92 -206 92 -176 L90 -142 Q86 -122 60 -124 Q0 -112 -62 -124 Q-96 -126 -95 -152 Z"/>
+<path d="M-72 -124 l6 10 l6 -10 l6 -10 l6 10 l6 10 l6 -10 l6 -10 l6 10 l6 10 l6 -10 l6 -10 l6 10 l6 10 l6 -10 l6 -10 l6 10 l6 10 l6 -10 l6 -10 l6 10 l6 10 l6 -10 l6 -10 l6 10" style="fill:none;stroke:#B7B3AF;stroke-width:5;stroke-linejoin:round"/>
+<path d="M-60 -196 Q0 -204 50 -194" style="fill:none;stroke:#FFF4E2;stroke-width:6;stroke-linecap:round;opacity:.8"/>
+<g transform="translate(74 -154)"><g class="g-head">
+<path class="fur ink" d="M-6 -30 Q4 -70 34 -104 L62 -86 Q36 -60 26 -10 Z"/>
+<path d="M38 -112 Q34 -148 10 -156" style="fill:none;stroke:#AF838D;stroke-width:13;stroke-linecap:round"/>
+<path class="fur ink" d="M24 -110 Q52 -128 84 -104 L112 -70 Q118 -58 106 -54 L80 -58 Q50 -68 30 -88 Z"/>
+<path class="ink" d="M36 -98 Q4 -92 -12 -70 Q18 -72 40 -88 Z" style="fill:#B7B3AF"/>
+<path class="ink" d="M84 -58 L80 -16 L92 -28 L98 -56 Z" style="fill:#FFF4E2"/>
+<ellipse cx="108" cy="-63" rx="8" ry="6" style="fill:#1F2A44"/>
+<path d="M92 -56 q8 4 16 2" style="fill:none;stroke:#1F2A44;stroke-width:3;stroke-linecap:round"/>
+<ellipse class="h-gape" cx="100" cy="-48" rx="10" ry="12" style="fill:#1F2A44;opacity:0"/>
+<circle cx="60" cy="-100" r="10" style="fill:#FFF4E2;stroke:#1F2A44;stroke-width:3"/>
+<rect class="g-eye" x="53" y="-103" width="14" height="6" rx="3" style="fill:#1F2A44"/>
+<g class="h-cap"><path d="M28 -114 L56 -120 L58 -108 L30 -104 Z" style="fill:#1F2A44"/><path d="M4 -124 L42 -140 L82 -126 L44 -112 Z" style="fill:#1F2A44;stroke:#1F2A44;stroke-width:3;stroke-linejoin:round"/><path d="M43 -126 L12 -121 L9 -98" style="fill:none;stroke:#E8466A;stroke-width:4;stroke-linecap:round"/><circle cx="9" cy="-95" r="5" style="fill:#E8466A"/></g>
+<g class="h-gl"><path d="M41 -101 L22 -106" style="fill:none;stroke:#1F2A44;stroke-width:4;stroke-linecap:round"/><circle cx="60" cy="-100" r="19" style="fill:rgba(255,255,255,.35);stroke:#1F2A44;stroke-width:5"/><path d="M52 -110 q6 -4 12 -2" style="fill:none;stroke:#FFF4E2;stroke-width:3;stroke-linecap:round"/></g>
+</g></g>
+</g>
+</svg>
+<div class="h-think" style="position:absolute;left:0;top:2%;max-width:50%;opacity:0;background:#FFF4E2;border:5px solid #1F2A44;border-radius:40px;padding:14px 22px;box-shadow:6px 8px 0 rgba(0,0,0,.14);font-weight:900;font-size:clamp(20px,2.3vw,30px);line-height:1.1">Everybody knows that!</div>
+<span class="h-think" style="position:absolute;left:49%;top:17%;width:18px;height:18px;border-radius:50%;opacity:0;background:#FFF4E2;border:4px solid #1F2A44"></span>
+<span class="h-think" style="position:absolute;left:54%;top:22%;width:11px;height:11px;border-radius:50%;opacity:0;background:#FFF4E2;border:3px solid #1F2A44"></span>
+<div class="h-say" style="position:absolute;left:0;top:2%;max-width:50%;background:#FFF4E2;border:5px solid #1F2A44;border-radius:32px;padding:14px 22px;box-shadow:6px 8px 0 rgba(0,0,0,.14);font-weight:900;font-size:clamp(20px,2.3vw,30px);line-height:1.1">Now I know better!</div>
+<div class="h-say" style="position:absolute;left:4%;top:20%;transform:rotate(-4deg);background:#E8466A;color:#FFF4E2;border:4px solid #1F2A44;border-radius:14px;padding:8px 18px;font-weight:900;font-size:clamp(18px,2.1vw,28px);letter-spacing:.06em;box-shadow:5px 6px 0 #1F2A44">DR. GARY</div>
+<svg class="h-tw" viewBox="-10 -10 20 20" aria-hidden="true" style="position:absolute;left:88%;top:3%;width:34px"><path d="M0 -10 L2 -2 L10 0 L2 2 L0 10 L-2 2 L-10 0 L-2 -2 Z" style="fill:#E8466A"/></svg>
+<svg class="h-tw" viewBox="-10 -10 20 20" aria-hidden="true" style="position:absolute;left:58%;top:6%;width:24px"><path d="M0 -10 L2 -2 L10 0 L2 2 L0 10 L-2 2 L-10 0 L-2 -2 Z" style="fill:#2FA36B"/></svg>
+<span class="h-ch h-ch1" style="position:absolute;right:2%;top:22%;opacity:0;font-weight:900;font-size:clamp(18px,2.2vw,28px);color:#E8466A">Chomp!</span>
+<span class="h-ch h-ch2" style="position:absolute;right:-2%;top:16%;opacity:0;font-weight:900;font-size:clamp(18px,2.2vw,28px);color:#E8466A">Chomp!</span>
+<span class="h-ch h-ch3" style="position:absolute;right:6%;top:10%;opacity:0;font-weight:900;font-size:clamp(18px,2.2vw,28px);color:#E8466A">Chomp!</span>
+<span class="h-cr h-cr1" style="position:absolute;left:80%;top:41%;width:10px;height:8px;opacity:0;background:#F2E8D9;border:2px solid #B7B3AF"></span>
+<span class="h-cr h-cr2" style="position:absolute;left:84%;top:42%;width:7px;height:7px;opacity:0;background:#F2E8D9;border:2px solid #B7B3AF"></span>
+<span class="h-cr h-cr3" style="position:absolute;left:78%;top:43%;width:8px;height:6px;opacity:0;background:#F2E8D9;border:2px solid #B7B3AF"></span>
+<div class="h-paper" style="position:absolute;right:0;top:30%;width:26%;opacity:0">
+<div class="h-bite" style="background:#F2E8D9;padding:12px 12px 16px;border-radius:4px;box-shadow:6px 8px 0 rgba(0,0,0,.14);display:flex;flex-direction:column;gap:6px">
+<span style="font-size:9px;font-weight:900;letter-spacing:.08em;color:#E8466A">PEER REVIEWED</span>
+<span style="font-size:13px;font-weight:900;line-height:1.15">Research paper</span>
+<span style="height:5px;border-radius:3px;background:rgba(31,42,68,.18)"></span><span style="height:5px;border-radius:3px;background:rgba(31,42,68,.18)"></span><span style="height:5px;width:70%;border-radius:3px;background:rgba(31,42,68,.18)"></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="display:block;width:100%;height:70px"><path d="M0 80 L0 54 L12 14 L24 54 L36 26 L48 54 L60 38 L72 54 L84 24 L96 54 L108 36 L120 54 L132 22 L144 54 L156 34 L168 54 L180 20 L192 54 L204 32 L216 54 L228 18 L240 54 L252 30 L264 54 L276 16 L288 54 L300 28 L312 54 L324 14 L336 54 L348 26 L360 54 L372 38 L384 54 L396 24 L408 54 L420 36 L432 54 L444 22 L456 54 L468 34 L480 54 L492 20 L504 54 L516 32 L528 54 L540 18 L552 54 L564 30 L576 54 L588 16 L600 54 L612 28 L624 54 L636 14 L648 54 L660 26 L672 54 L684 38 L696 54 L708 24 L720 54 L732 36 L744 54 L756 22 L768 54 L780 34 L792 54 L804 20 L816 54 L828 32 L840 54 L852 18 L864 54 L876 30 L888 54 L900 16 L912 54 L924 28 L936 54 L948 14 L960 54 L972 26 L984 54 L996 38 L1008 54 L1020 24 L1032 54 L1044 36 L1056 54 L1068 22 L1080 54 L1092 34 L1104 54 L1116 20 L1128 54 L1140 32 L1152 54 L1164 18 L1176 54 L1188 30 L1200 54 L1212 16 L1224 54 L1236 28 L1248 54 L1260 14 L1272 54 L1284 26 L1296 54 L1308 38 L1320 54 L1332 24 L1344 54 L1356 36 L1368 54 L1380 22 L1392 54 L1404 34 L1416 54 L1428 20 L1440 54 L1440 80 Z" style="fill:#97CCA6"/></svg>
+</section>
+
+<div style="background:#1F2A44;border-top:6px solid #2FA36B">
+<div style="max-width:1200px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 28px;color:#FFF4E2;font-weight:800;font-size:17px;letter-spacing:.1em;text-transform:uppercase">
+<span style="display:flex;align-items:center;gap:28px;white-space:nowrap"><span style="width:8px;height:8px;border-radius:50%;background:#E8466A"></span>Real research papers</span>
+<span style="display:flex;align-items:center;gap:28px;white-space:nowrap"><span style="width:8px;height:8px;border-radius:50%;background:#E8466A"></span>Real science</span>
+<span style="display:flex;align-items:center;gap:28px;white-space:nowrap"><span style="width:8px;height:8px;border-radius:50%;background:#E8466A"></span>Real facts</span>
+<span style="display:flex;align-items:center;gap:28px;white-space:nowrap"><span style="width:8px;height:8px;border-radius:50%;background:#E8466A"></span>Real goat</span>
+
+</div>
+</div>
+
+<section id="gary" style="max-width:1200px;margin:0 auto;padding:110px 32px 90px;display:flex;flex-wrap:wrap;align-items:center;gap:64px">
+<div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<span style="font-weight:900;font-size:16px;letter-spacing:.14em;color:#E8466A">MEET GARY</span>
+<h2 style="margin:0;font-size:clamp(40px,5vw,68px);line-height:1;font-weight:900;letter-spacing:-0.03em">Meet Gary.<span style="display:block;color:#E8466A">He's about to get smarter.</span></h2>
+<p style="margin:0;font-size:20px;line-height:1.55;font-weight:500;max-width:540px">Gary believes what everyone believes, and he says it out loud. Then a real research paper shows him what's actually true, and he learns it at the same moment you do. No lecture, no professor. Just a goat having a very educational day.</p>
+<p style="margin:0;font-size:clamp(22px,2.2vw,28px);line-height:1.3;font-weight:900;letter-spacing:-0.01em">Gary believes it. Science checks it. Gary learns it. <span style="color:#E8466A">So do you.</span></p>
+</div>
+<div style="flex:1 1 380px;min-width:0;display:flex;justify-content:center">
+<div class="card" style="position:relative;width:100%;max-width:400px;transform:rotate(-3deg);background:#E8466A;border:5px solid #1F2A44;border-radius:28px;padding:14px;box-shadow:14px 16px 0 #1F2A44">
+<div style="background:#FFF4E2;border:4px solid #1F2A44;border-radius:18px;overflow:hidden;display:flex;flex-direction:column">
+<div style="display:flex;justify-content:space-between;align-items:baseline;padding:16px 20px 12px">
+<span style="font-size:34px;font-weight:900;letter-spacing:-0.02em">Gary</span><span style="font-size:13px;font-weight:900;letter-spacing:.12em;opacity:.6">NO. 001</span>
+</div>
+<div style="position:relative;margin:0 16px;height:230px;border:4px solid #1F2A44;border-radius:12px;background:#FCDCD1;overflow:hidden">
+<div style="position:absolute;right:-30px;top:-30px;width:170px;height:170px;border-radius:50%;background:#FBD8CF"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:46px;background:#97CCA6"></div>
+<svg viewBox="-215 -322 310 198" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%">
+<g style="opacity:.85"><path d="M0 -10 L2 -2 L10 0 L2 2 L0 10 L-2 2 L-10 0 L-2 -2 Z" transform="translate(44 -290) scale(1.2)" style="fill:#E8466A"/><path d="M0 -10 L2 -2 L10 0 L2 2 L0 10 L-2 2 L-10 0 L-2 -2 Z" transform="translate(-170 -200) scale(0.8)" style="fill:#2FA36B"/><path d="M0 -10 L2 -2 L10 0 L2 2 L0 10 L-2 2 L-10 0 L-2 -2 Z" transform="translate(-200 -296) scale(1.1)" style="fill:#E8466A"/><path d="M0 -10 L2 -2 L10 0 L2 2 L0 10 L-2 2 L-10 0 L-2 -2 Z" transform="translate(-4 -296) scale(0.9)" style="fill:#2FA36B"/><path d="M0 -10 L2 -2 L10 0 L2 2 L0 10 L-2 2 L-10 0 L-2 -2 Z" transform="translate(-120 -312) scale(0.7)" style="fill:#2FA36B"/></g>
+<g transform="scale(-1 1)">
+<ellipse cx="0" cy="6" rx="120" ry="14" style="fill:rgba(31,42,68,.14)"/>
+<g>
+<g transform="translate(-50 -124)"><path d="M0 0 L3 62 L-2 112" style="fill:none;stroke:#949396;stroke-width:13;stroke-linecap:round;stroke-linejoin:round"/><path d="M-14 110 h26 l-2 12 h-22 Z" style="fill:#1F2A44"/></g>
+<g transform="translate(76 -124)"><path d="M0 0 L3 62 L-2 112" style="fill:none;stroke:#949396;stroke-width:13;stroke-linecap:round;stroke-linejoin:round"/><path d="M-14 110 h26 l-2 12 h-22 Z" style="fill:#1F2A44"/></g>
+<g transform="translate(-70 -124)"><path d="M0 0 L3 62 L-2 112" style="fill:none;stroke:#B7B3AF;stroke-width:13;stroke-linecap:round;stroke-linejoin:round"/><path d="M-14 110 h26 l-2 12 h-22 Z" style="fill:#1F2A44"/></g>
+<g transform="translate(56 -124)"><path d="M0 0 L3 62 L-2 112" style="fill:none;stroke:#B7B3AF;stroke-width:13;stroke-linecap:round;stroke-linejoin:round"/><path d="M-14 110 h26 l-2 12 h-22 Z" style="fill:#1F2A44"/></g>
+<g transform="translate(-84 -156)"><g><path class="fur ink" d="M-6 -44 Q-22 -78 -4 -94 Q10 -72 6 -46 Z"/></g></g>
+<path class="fur ink" d="M-95 -186 Q-96 -212 -68 -212 L58 -208 Q92 -206 92 -176 L90 -142 Q86 -122 60 -124 Q0 -112 -62 -124 Q-96 -126 -95 -152 Z"/>
+<path d="M-72 -124 l6 10 l6 -10 l6 -10 l6 10 l6 10 l6 -10 l6 -10 l6 10 l6 10 l6 -10 l6 -10 l6 10 l6 10 l6 -10 l6 -10 l6 10 l6 10 l6 -10 l6 -10 l6 10 l6 10 l6 -10 l6 -10 l6 10" style="fill:none;stroke:#B7B3AF;stroke-width:5;stroke-linejoin:round"/>
+<path d="M-60 -196 Q0 -204 50 -194" style="fill:none;stroke:#FFF4E2;stroke-width:6;stroke-linecap:round;opacity:.8"/>
+<g transform="translate(74 -154) rotate(-18)"><g class="c-head">
+<path class="fur ink" d="M-6 -30 Q4 -70 34 -104 L62 -86 Q36 -60 26 -10 Z"/>
+<path d="M38 -112 Q34 -148 10 -156" style="fill:none;stroke:#AF838D;stroke-width:13;stroke-linecap:round"/>
+<path class="fur ink" d="M24 -110 Q52 -128 84 -104 L112 -70 Q118 -58 106 -54 L80 -58 Q50 -68 30 -88 Z"/>
+<path class="ink" d="M36 -98 Q4 -92 -12 -70 Q18 -72 40 -88 Z" style="fill:#B7B3AF"/>
+<path class="ink" d="M84 -58 L80 -16 L92 -28 L98 -56 Z" style="fill:#FFF4E2"/>
+<ellipse cx="108" cy="-63" rx="8" ry="6" style="fill:#1F2A44"/>
+<path d="M92 -56 q8 4 16 2" style="fill:none;stroke:#1F2A44;stroke-width:3;stroke-linecap:round"/>
+<circle cx="60" cy="-100" r="10" style="fill:#FFF4E2;stroke:#1F2A44;stroke-width:3"/>
+<rect class="c-eye" x="53" y="-103" width="14" height="6" rx="3" style="fill:#1F2A44"/>
+</g></g>
+</g>
+</g>
+</svg>
+</div>
+<div style="padding:10px 20px 6px;display:flex;flex-direction:column">
+<div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:2px dotted rgba(31,42,68,.25)"><span style="font-size:13px;font-weight:900;letter-spacing:.1em;color:#E8466A;flex:none">JOB</span><span style="font-size:16px;font-weight:800;text-align:right">Lead reviewer</span></div><div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:2px dotted rgba(31,42,68,.25)"><span style="font-size:13px;font-weight:900;letter-spacing:.1em;color:#E8466A;flex:none">DIET</span><span style="font-size:16px;font-weight:800;text-align:right">Research papers</span></div><div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:2px dotted rgba(31,42,68,.25)"><span style="font-size:13px;font-weight:900;letter-spacing:.1em;color:#E8466A;flex:none">SUPERPOWER</span><span style="font-size:16px;font-weight:800;text-align:right">1-minute peer review</span></div>
+</div>
+<div style="margin-top:10px;background:#1F2A44;color:#FFF4E2;padding:10px 20px;display:flex;justify-content:space-between;font-size:12px;font-weight:900;letter-spacing:.12em"><span>SMARTER THAN A GOAT</span><span>SERIES 1</span></div>
+</div>
+<div class="holo" style="position:absolute;inset:0;border-radius:24px;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.55) 45%,rgba(255,214,230,.4) 50%,rgba(200,255,230,.4) 55%,transparent 65%);background-size:300% 100%;background-position:120% 0;mix-blend-mode:soft-light"></div>
+</div>
+</div>
+</section>
+<div style="margin-top:20px"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="display:block;width:100%;height:60px"><path d="M0 30 C180 0 360 0 540 30 C720 60 900 60 1080 30 C1260 0 1350 10 1440 24 L1440 60 L0 60 Z" style="fill:#FCDCD1"/></svg><div style="background:#FCDCD1"><section style="max-width:1200px;margin:0 auto;padding:70px 32px 110px;display:flex;flex-wrap:wrap;align-items:center;gap:56px">
+<div style="flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<span style="font-weight:900;font-size:16px;letter-spacing:.14em;color:#E8466A">THE CREDITS</span>
+<h2 style="margin:0;font-size:clamp(40px,5vw,68px);line-height:1;font-weight:900;letter-spacing:-0.03em">Gary reads the paper so you don't have to. <span style="color:#E8466A">Then he eats it.</span></h2>
+<p style="margin:0;font-size:20px;line-height:1.5;font-weight:500;max-width:540px">Every fact comes from a real paper, credited on screen. Want the full story? The paper is still out there. Gary's copy isn't.</p>
+</div>
+<div style="flex:1 1 400px;min-width:0;max-width:520px"><svg viewBox="0 0 490 300" role="img" aria-label="An empty plate with a knife, fork, napkin, crumbs and one torn scrap of paper that says peer reviewed" style="width:100%;height:auto;display:block"><ellipse cx="250" cy="262" rx="220" ry="24" style="fill:rgba(31,42,68,.12)"/><path d="M8 120 L114 104 L124 262 L18 276 Z" style="fill:#F4B6C2;stroke:#1F2A44;stroke-width:4;stroke-linejoin:round"/><path d="M13 198 L119 184" style="stroke:#E8466A;stroke-width:3;opacity:.45"/><path d="M28 116 L38 270 M98 106 L108 264" style="stroke:#FFF4E2;stroke-width:4;opacity:.6"/><ellipse cx="282" cy="180" rx="150" ry="78" style="fill:#FFF4E2;stroke:#1F2A44;stroke-width:4;stroke-linejoin:round;stroke-width:5"/><ellipse cx="282" cy="176" rx="104" ry="50" style="fill:none;stroke:#E9E0D2;stroke-width:5"/><path d="M170 140 Q200 112 250 106" style="fill:none;stroke:#FFFFFF;stroke-width:6;stroke-linecap:round;opacity:.9"/><g transform="translate(226 150) rotate(-7)"><path d="M0 6 L9 0 L16 7 L25 1 L33 8 L44 2 L55 9 L67 3 L79 10 L92 4 L104 10 L116 5 L122 16 L115 26 L122 38 L114 48 L118 60 L60 62 L4 60 L9 48 L2 36 L9 24 L3 14 Z" style="fill:#F2E8D9;stroke:#1F2A44;stroke-width:3;stroke-linejoin:round"/><text x="61" y="30" text-anchor="middle" style="font-family:Inter,sans-serif;font-weight:900;font-size:12px;fill:#E8466A">PEER REVIEWED</text><path d="M18 42 h86 M18 51 h56" style="stroke:#B7B3AF;stroke-width:3;stroke-linecap:round"/></g><path d="M0 0 L11 -2 L13 8 L2 10 Z" transform="translate(200 200) rotate(20)" style="fill:#F2E8D9;stroke:#1F2A44;stroke-width:2.5;stroke-linejoin:round"/><path d="M0 0 L9 0 L10 8 L0 7 Z" transform="translate(358 206) rotate(-30)" style="fill:#F2E8D9;stroke:#1F2A44;stroke-width:2.5;stroke-linejoin:round"/><path d="M0 0 L12 1 L10 9 L1 8 Z" transform="translate(372 160) rotate(15)" style="fill:#F2E8D9;stroke:#1F2A44;stroke-width:2.5;stroke-linejoin:round"/><path d="M0 0 L8 -1 L9 6 L1 7 Z" transform="translate(236 228) rotate(-12)" style="fill:#F2E8D9;stroke:#1F2A44;stroke-width:2.5;stroke-linejoin:round"/><path d="M0 0 L7 0 L7 6 L0 6 Z" transform="translate(330 236) rotate(40)" style="fill:#F2E8D9;stroke:#1F2A44;stroke-width:2.5;stroke-linejoin:round"/><path d="M0 0 L7 0 L8 6 L0 6 Z" transform="translate(176 150) rotate(8)" style="fill:#F2E8D9;stroke:#1F2A44;stroke-width:2.5;stroke-linejoin:round"/><path d="M0 0 L8 0 L8 6 L0 6 Z" transform="translate(150 252) rotate(0)" style="fill:#F2E8D9;stroke:#1F2A44;stroke-width:2.5;stroke-linejoin:round"/><g transform="translate(64 50) rotate(-6)"><path d="M-18 0 L-18 34 Q-18 52 -5 55 L-5 76 L5 76 L5 55 Q18 52 18 34 L18 0 L12 0 L12 30 L7 30 L7 0 L2 0 L2 30 L-2 30 L-2 0 L-7 0 L-7 30 L-12 30 L-12 0 Z" style="fill:#E9E0D2;stroke:#1F2A44;stroke-width:4;stroke-linejoin:round;stroke-width:3.5"/><rect x="-9" y="74" width="18" height="118" rx="9" style="fill:#B7B3AF;stroke:#1F2A44;stroke-width:4;stroke-linejoin:round"/><path d="M-3 90 v80" style="stroke:#FFF4E2;stroke-width:3;stroke-linecap:round;opacity:.7"/></g><g transform="translate(464 56) rotate(4)"><path d="M-10 0 Q14 14 10 104 L-10 104 Z" style="fill:#E9E0D2;stroke:#1F2A44;stroke-width:4;stroke-linejoin:round;stroke-width:3.5"/><rect x="-12" y="100" width="22" height="92" rx="10" style="fill:#B7B3AF;stroke:#1F2A44;stroke-width:4;stroke-linejoin:round"/><path d="M-4 116 v60" style="stroke:#FFF4E2;stroke-width:3;stroke-linecap:round;opacity:.7"/></g></svg></div>
+</section></div></div>
+
+
+
+<section id="episodes" style="max-width:1200px;margin:0 auto;padding:110px 32px 110px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px">
+<div style="display:flex;flex-direction:column;gap:14px">
+<span style="font-weight:900;font-size:16px;letter-spacing:.14em;color:#E8466A">EPISODES SO FAR</span>
+<h2 style="margin:0;font-size:clamp(40px,5vw,68px);line-height:1;font-weight:900;letter-spacing:-0.03em">Some things Gary got wrong.</h2>
+</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:32px">
+
+<a class="card" href="https://youtube.com/shorts/vC3rYJ_JUw0" style="flex:1 1 320px;min-width:0;text-decoration:none;color:#1F2A44;background:#FFFBF5;border:4px solid #1F2A44;border-radius:30px;overflow:hidden;box-shadow:10px 12px 0 #1F2A44;display:flex;flex-direction:column">
+<div style="position:relative;height:250px;background:#FCDCD1;border-bottom:4px solid #1F2A44;display:flex;align-items:center;justify-content:center">
+<svg viewBox="0 0 300 220" aria-hidden="true" style="width:78%;height:auto">
+<path d="M150 230 Q138 150 152 70" style="fill:none;stroke:#2FA36B;stroke-width:14;stroke-linecap:round"/>
+<ellipse cx="190" cy="150" rx="34" ry="14" transform="rotate(-25 190 150)" style="fill:#29755C"/>
+<path d="M144 140 L144 166 L112 182 Z" style="fill:#7A3755"/><path d="M155 100 L156 124 L188 138 Z" style="fill:#7A3755"/><path d="M146 186 L146 206 L120 218 Z" style="fill:#7A3755"/>
+<circle cx="126" cy="168" r="30" style="fill:none;stroke:#E8466A;stroke-width:5"/>
+<circle cx="152" cy="58" r="40" style="fill:#E8466A;stroke:#1F2A44;stroke-width:5"/><path d="M152 58 m-6 0 a6 6 0 1 1 12 0 a12 12 0 1 1 -24 0 a18 18 0 1 1 36 0" style="fill:none;stroke:#1F2A44;stroke-width:4;stroke-linecap:round"/>
+</svg>
+</div>
+<div style="padding:28px;display:flex;flex-direction:column;gap:12px;flex-grow:1">
+<h3 style="margin:0;font-size:32px;line-height:1.05;font-weight:900;letter-spacing:-0.02em">Why roses don't have thorns</h3>
+<p style="margin:0;font-size:17px;line-height:1.5;font-weight:500">They're prickles, not thorns. And they are built to almost never break.</p>
+<p style="margin:0;font-size:13px;line-height:1.4;font-weight:600;opacity:.7">Levavi and Bar-On, PNAS Nexus, 2024</p>
+<span style="margin-top:auto;padding-top:8px;font-weight:900;font-size:17px;color:#E8466A;display:flex;align-items:center;gap:8px">Watch the Short <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="fill:none;stroke:#E8466A;stroke-width:3;stroke-linecap:round;stroke-linejoin:round"><path d="M3 9 h11 M9 4 l5 5 l-5 5"/></svg></span>
+</div>
+</a>
+
+<a class="card" href="https://youtube.com/shorts/P9hosfH6MUs" style="flex:1 1 320px;min-width:0;text-decoration:none;color:#1F2A44;background:#FFFBF5;border:4px solid #1F2A44;border-radius:30px;overflow:hidden;box-shadow:10px 12px 0 #1F2A44;display:flex;flex-direction:column">
+<div style="position:relative;height:250px;background:#D9EEDD;border-bottom:4px solid #1F2A44;display:flex;align-items:center;justify-content:center">
+<svg viewBox="0 0 300 220" aria-hidden="true" style="width:78%;height:auto"><g transform="translate(60 118) rotate(-4) scale(1.2)"><path d="M14 -6 C40 -14 90 -30 140 -36 C168 -38 182 -22 176 -4 C168 16 132 20 98 16 C66 12 36 8 14 6 Z" style="fill:#F3DDB8;stroke:#1F2A44;stroke-width:3.5;stroke-linejoin:round"/><clipPath id="tipu-wing"><path d="M14 -6 C40 -14 90 -30 140 -36 C168 -38 182 -22 176 -4 C168 16 132 20 98 16 C66 12 36 8 14 6 Z"/></clipPath><g clip-path="url(#tipu-wing)"><path d="M30 -9.2 C28 -1.2 20 -1.6 12 4.6 M38 -11.3 C36 -3.3 28 0.2 20 6.3 M46 -13.4 C44 -5.4 36 1.9 28 8.1 M54 -15.3 C52 -7.3 44 3.5 36 9.7 M62 -17.2 C60 -9.2 52 5.1 44 11.3 M70 -19.1 C68 -11.1 60 6.4 52 12.8 M78 -20.9 C76 -12.9 68 7.6 60 14.0 M86 -22.6 C84 -14.6 76 8.5 68 15.1 M94 -24.4 C92 -16.4 84 9.3 76 15.9 M102 -26.1 C100 -18.1 92 9.8 84 16.5 M110 -27.8 C108 -19.8 100 10.0 92 16.9 M118 -29.5 C116 -21.5 108 9.9 100 17.0 M126 -31.1 C124 -23.1 116 9.7 108 16.8 M134 -32.8 C132 -24.8 124 9.1 116 16.4 M142 -34.4 C140 -26.4 132 8.3 124 15.7 M150 -36.0 C148 -28.0 140 7.3 132 14.8 M158 -37.6 C156 -29.6 148 6.1 140 13.7 M166 -39.2 C164 -31.2 156 4.7 148 12.4 " style="fill:none;stroke:#CFA676;stroke-width:1.6;stroke-linecap:round"/></g><path d="M88 24 L95 12 L90 4 L98 -4 L95 -11 L104 -22 L109 -12 L116 -6 L113 3 L121 10 L124 24 Z" style="fill:#D9EEDD"/><path d="M89 18 L95 12 L90 4 L98 -4 L95 -11 L104 -22 L109 -12 L116 -6 L113 3 L121 10 L123 18" style="fill:none;stroke:#1F2A44;stroke-width:3;stroke-linejoin:round;stroke-linecap:round"/><path d="M14 -6 C40 -14 90 -30 140 -36" style="fill:none;stroke:#7A3755;stroke-width:5;stroke-linecap:round"/><path d="M-22 0 C-22 -12 -8 -16 4 -12 C14 -9 20 -4 20 0 C20 5 14 10 4 12 C-8 16 -22 12 -22 0 Z" style="fill:#8C4B3F;stroke:#1F2A44;stroke-width:3.5;stroke-linejoin:round"/><path d="M-18 0 C-8 -3 6 -3 18 0" style="fill:none;stroke:#5E2E2A;stroke-width:2.5;stroke-linecap:round"/><path d="M-14 -7 q6 -4 14 -3" style="fill:none;stroke:#FFF4E2;stroke-width:2.5;stroke-linecap:round;opacity:.6"/></g></svg>
+</div>
+<div style="padding:28px;display:flex;flex-direction:column;gap:12px;flex-grow:1">
+<h3 style="margin:0;font-size:32px;line-height:1.05;font-weight:900;letter-spacing:-0.02em">Why torn helicopter seeds still fly</h3>
+<p style="margin:0;font-size:17px;line-height:1.5;font-weight:500">Seven percent of the wing does half the work, and it tears the safe way.</p>
+<p style="margin:0;font-size:13px;line-height:1.4;font-weight:600;opacity:.7">Ezra, Levavi and Bar-On, Acta Biomaterialia, 2023</p>
+<span style="margin-top:auto;padding-top:8px;font-weight:900;font-size:17px;color:#E8466A;display:flex;align-items:center;gap:8px">Watch the Short <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="fill:none;stroke:#E8466A;stroke-width:3;stroke-linecap:round;stroke-linejoin:round"><path d="M3 9 h11 M9 4 l5 5 l-5 5"/></svg></span>
+</div>
+</a>
+
+<a class="card" href="https://youtube.com/shorts/t8JRbXHVxIE" style="flex:1 1 320px;min-width:0;text-decoration:none;color:#1F2A44;background:#FFFBF5;border:4px solid #1F2A44;border-radius:30px;overflow:hidden;box-shadow:10px 12px 0 #1F2A44;display:flex;flex-direction:column">
+<div style="position:relative;height:250px;background:#1F2A44;border-bottom:4px solid #1F2A44;display:flex;align-items:center;justify-content:center">
+<span style="position:absolute;right:18px;top:18px;background:#1F2A44;color:#FFF4E2;font-weight:900;font-size:12px;letter-spacing:.1em;padding:6px 12px;border-radius:999px;border:3px solid #E8466A">IG NOBEL EDITION</span>
+<svg viewBox="0 0 300 220" aria-hidden="true" style="width:78%;height:auto;margin-top:24px">
+<path d="M70 60 l10 -16 l10 16 l-10 16 z M222 50 l8 -12 l8 12 l-8 12 z M232 150 l10 -15 l10 15 l-10 15 z M52 150 l8 -12 l8 12 l-8 12 z" style="fill:#D1E2C8;stroke:#286D59;stroke-width:3;stroke-linejoin:round"/>
+<ellipse cx="170" cy="208" rx="66" ry="7" style="fill:rgba(0,0,0,.35)"/><path d="M196 80 L226 70 L226 195 L196 205 Z" style="fill:#DCD2C2;stroke:#1F2A44;stroke-width:4;stroke-linejoin:round"/><path d="M196 172 L226 162 L226 195 L196 205 Z" style="fill:#B8384F"/><path d="M196 80 L226 70 L226 195 L196 205 Z" style="fill:none;stroke:#1F2A44;stroke-width:4;stroke-linejoin:round"/><path d="M196 80 L226 70 L211 41 Z" style="fill:#CFC4B2;stroke:#1F2A44;stroke-width:4;stroke-linejoin:round"/><path d="M204 72 L211 52 L218 70" style="fill:none;stroke:#1F2A44;stroke-width:2;opacity:.5"/><path d="M110 80 L196 80 L211 41 L125 41 Z" style="fill:#F1E8D8;stroke:#1F2A44;stroke-width:4;stroke-linejoin:round"/><path d="M125 41 L211 41 L211 27 L125 27 Z" style="fill:#E6DCCB;stroke:#1F2A44;stroke-width:4;stroke-linejoin:round"/><path d="M134 34 h68" style="stroke:#B7B3AF;stroke-width:2"/><rect x="110" y="80" width="86" height="125" style="fill:#FDF8EF;stroke:#1F2A44;stroke-width:4;stroke-linejoin:round"/><rect x="112" y="172" width="82" height="31" style="fill:#E8466A"/><path d="M112 172 q20 -8 41 0 t41 0" style="fill:#E8466A"/><rect x="110" y="80" width="86" height="125" style="fill:none;stroke:#1F2A44;stroke-width:4;stroke-linejoin:round"/><text x="153" y="96" text-anchor="middle" style="font-family:Inter,sans-serif;font-weight:800;font-size:7px;letter-spacing:1px;fill:#1F2A44;opacity:.6">FRESH · WHOLE</text><path d="M146 112 q-8 -14 -18 -16 M160 112 q8 -14 18 -16 M144 128 l-14 -7 M144 138 l-16 2 M144 148 l-14 9 M162 128 l14 -7 M162 138 l16 2 M162 148 l14 9" style="fill:none;stroke:#6B3552;stroke-width:3;stroke-linecap:round"/><ellipse cx="153" cy="115" rx="9" ry="7" style="fill:#6B3552"/><ellipse cx="153" cy="138" rx="15" ry="20" style="fill:#6B3552"/><path d="M153 122 v34" style="stroke:#FDF8EF;stroke-width:1.5;opacity:.5"/><text x="153" y="194" text-anchor="middle" style="font-family:Inter,sans-serif;font-weight:900;font-size:14px;fill:#FFF4E2;letter-spacing:.5px">BUG MILK</text><text x="211" y="150" text-anchor="middle" transform="skewY(-18) translate(0 68)" style="font-family:Inter,sans-serif;font-weight:900;font-size:10px;fill:#1F2A44;opacity:.6">1 L</text>
+</svg>
+</div>
+<div style="padding:28px;display:flex;flex-direction:column;gap:12px;flex-grow:1">
+<h3 style="margin:0;font-size:32px;line-height:1.05;font-weight:900;letter-spacing:-0.02em">Why you'd want to milk a cockroach</h3>
+<p style="margin:0;font-size:17px;line-height:1.5;font-weight:500">The milk turns into crystals with three times the energy of milk. It won the 2026 Ig Nobel Prize in Chemistry.</p>
+<p style="margin:0;font-size:13px;line-height:1.4;font-weight:600;opacity:.7">Banerjee et al., IUCrJ, 2016</p>
+<span style="margin-top:auto;padding-top:8px;font-weight:900;font-size:17px;color:#E8466A;display:flex;align-items:center;gap:8px">Watch the Short <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="fill:none;stroke:#E8466A;stroke-width:3;stroke-linecap:round;stroke-linejoin:round"><path d="M3 9 h11 M9 4 l5 5 l-5 5"/></svg></span>
+</div>
+</a>
+
+</div>
+</section>
+
+<section style="max-width:1200px;margin:0 auto;padding:0 32px 110px">
+<div style="background:#E8466A;color:#FFF4E2;border:4px solid #1F2A44;border-radius:36px;box-shadow:12px 14px 0 #1F2A44;padding:56px 48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<h2 style="margin:0;font-size:clamp(34px,4.4vw,56px);line-height:1.02;font-weight:900;letter-spacing:-0.03em">Got a paper for Dr. Gary to review?</h2>
+<p style="margin:0;font-size:19px;font-weight:600;line-height:1.45">Send it to Gary for a 1-minute peer review. Published research that overturns something everyone believes is exactly what he's hungry for.</p>
+</div>
+<a class="btn" href="https://www.youtube.com/@GOATPeerReview" style="background:#FFF4E2;color:#1F2A44;text-decoration:none;font-weight:900;font-size:19px;padding:18px 30px;border-radius:999px;border:4px solid #1F2A44;box-shadow:6px 7px 0 #1F2A44">Submit your paper</a>
+</div>
+</section>
+
+<footer style="background:#FCDCD1;border-top:6px solid #1F2A44">
+<div style="max-width:1200px;margin:0 auto;padding:110px 32px 48px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px">
+<h2 style="margin:0;font-size:clamp(38px,5vw,72px);line-height:1;font-weight:900;letter-spacing:-0.03em;max-width:1000px">Ready to get smarter<span style="display:block;color:#E8466A">than a goat?</span></h2>
+<p style="margin:0;font-size:22px;font-weight:600;max-width:640px;line-height:1.45">New episodes with Gary, about a minute each. Bring the friend who is always sure.</p>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px">
+<a class="btn" href="https://www.youtube.com/@GOATPeerReview" style="background:#E8466A;color:#FFF4E2;text-decoration:none;font-weight:900;font-size:21px;padding:20px 36px;border-radius:999px;border:4px solid #1F2A44;box-shadow:6px 7px 0 #1F2A44">Subscribe to Dr. Gary</a>
+<a class="btn" href="#episodes" style="background:#FFF4E2;color:#1F2A44;text-decoration:none;font-weight:900;font-size:21px;padding:20px 36px;border-radius:999px;border:4px solid #1F2A44;box-shadow:6px 7px 0 #1F2A44">Watch an episode</a>
+</div>
+<div style="margin-top:60px;width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:15px;font-weight:700;opacity:.75;border-top:2px solid rgba(31,42,68,.2);padding-top:24px">
+<span>Dr. Gary · @GOATPeerReview</span>
+<span>Real research papers. One very hungry reviewer.</span>
+</div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
